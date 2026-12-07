@@ -1,6 +1,28 @@
 {
   "songs": [
     {
+      "slug": "backlight",
+      "title": "Backlight",
+      "artist": "Ado",
+      "file": "songs/backlight/song.gp",
+      "defaultTrack": 0,
+      "audioOffsetSeconds": 0,
+      "theme": "default",
+      "tags": [],
+      "speedFiles": {
+        "50": "songs/backlight/speed-50.mp3",
+        "55": "songs/backlight/speed-55.mp3",
+        "60": "songs/backlight/speed-60.mp3",
+        "65": "songs/backlight/speed-65.mp3",
+        "70": "songs/backlight/speed-70.mp3",
+        "75": "songs/backlight/speed-75.mp3",
+        "80": "songs/backlight/speed-80.mp3",
+        "85": "songs/backlight/speed-85.mp3",
+        "90": "songs/backlight/speed-90.mp3",
+        "95": "songs/backlight/speed-95.mp3"
+      }
+    },
+    {
       "slug": "from-the-beginning",
       "title": "From the Beginning",
       "artist": "Emerson, Lake & Palmer",
